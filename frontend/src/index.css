@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-primary antialiased font-sans selection:bg-white/20;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    @apply bg-surface border border-white/5 rounded-xl transition-colors duration-200;
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-b from-white to-white/60;
+  }
+}
